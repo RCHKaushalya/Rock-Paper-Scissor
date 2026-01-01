@@ -4,6 +4,14 @@
 #include <time.h>
 #include <ctype.h>
 
+void clearScreen() {
+    #ifdef _WIN32
+        system("cls");
+    #else
+        system("clear");
+    #endif
+}
+
 int game(char you, char computer) {
     if (you == computer)
         return 0;
@@ -33,6 +41,12 @@ int main() {
     srand(time(NULL));
 
     while(1) {
+        clearScreen();
+
+        printf("\t=================== Rock Paper Scissors Game ===================\n\n");
+        printf("\tCurrent Score --> Wins: %d, Losses: %d, Draws: %d\n", win, lose, draw);
+        printf("\t================================================================\n");
+
         int n = rand() % 3; // 0 - Rock, 1 - Paper, 2 - Scissors
         computer = (n == 0) ? 'R' : (n == 1) ? 'P' : 'S';
 
@@ -41,8 +55,9 @@ int main() {
         you = toupper(you);
 
         if (you == 'Q') {
-            printf("\n\tThanks for playing! Goodbye!");
+            clearScreen();
             printf("\n\tFinal Score: Wins: %d, Losses: %d, Draws: %d\n", win, lose, draw);
+            printf("\n\tThanks for playing! Goodbye!");
             break;
         }
 
@@ -65,7 +80,9 @@ int main() {
             printf("\tIt's a Draw! You both chose %s", choiceName(you));
         }
 
-        printf("\n\tCurrent Score: Wins: %d, Losses: %d, Draws: %d\n", win, lose, draw);
+        printf("\n\n\tPress Enter to continue...");
+        getchar(); // to consume the newline character left by previous input
+        getchar(); // to wait for user to press Enter
     }
 
     return 0;
