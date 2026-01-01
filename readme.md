@@ -25,7 +25,7 @@ This project helped me practice **control flow, functions, random number generat
 ## 🚀 How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/RCHKaushalya/rock-paper-scissors.git
+   git clone [https://github.com/RCHKaushalya/rock-paper-scissors.git](https://github.com/RCHKaushalya/Rock-Paper-Scissor)
    cd rock-paper-scissors
    ```
 
@@ -53,7 +53,7 @@ This project helped me practice **control flow, functions, random number generat
 This repository is linked to my portfolio.  
 Visit 👉 [My Portfolio](https://rchkaushalya.github.io/Portfolio) and check the **Projects** section to see this game featured.
 
-👉 [View Documentation](https://rchkaushalya.github.io/rock-paper-scissor)
+👉 [View Documentation](https://rchkaushalya.github.io/Rock-Paper-Scissor)
 
 ---
 
